@@ -6,7 +6,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urlparse
 
-# Import dari wp2shell
+# Import dari wp2shell (sekarang semua file di direktori yang sama)
 from client import BatchClient, TargetError
 from sqli import BlindSQLi, UnionSQLi, ErrorBasedSQLi
 from version import public_version_hints, wordpress_markers
